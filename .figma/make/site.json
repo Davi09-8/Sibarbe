@@ -1,0 +1,10 @@
+{
+  "description": "Website berdesain modern dengan warna biru lembut yang menyajikan informasi berdasarkan dokumen PDF secara jelas dan nyaman bagi pengunjung.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
